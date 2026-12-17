@@ -26,3 +26,29 @@ La liberté de publication sur Internet a fait apparaître une grande quantité 
 - Abonnements institutionnels pour les établissements académiques et professionnels
 - Partenariats avec des établissements pour la validation et la publication d'articles étudiants
 - Publicité ciblée pour les entreprises et organisations des domaines académiques et professionnels
+
+## Démo en ligne
+
+Le site est déployé sur Render : https://systeme-gestion-blog-collaboratif.onrender.com/
+
+Pour tester les fonctionnalités, Coordonnées de connexion : Auteur : Francois2/dada0000, Éditeur : Idriss/dada0000, Étudiant : Idriss2/dada0000 
+Evrivez-moi pour recevoir un accès de démonstration pour admin. Les comptes de démonstration n'ont pas de droits d'administration.
+
+## Fonctionnalités
+
+- Soumission, validation et gestion des publications
+- Gestion des commentaires
+- Gestion des rôles : administrateur, auteur, éditeur et étudiant
+
+## Installation locale
+
+```bash
+git clone https://github.com/DarylNg514/Systeme_Gestion_Blog_Collaboratif.git
+cd [nom-du-depot]
+python -m venv venv
+venv\Scripts\activate          # Windows
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+```
